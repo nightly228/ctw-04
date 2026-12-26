@@ -1,0 +1,6 @@
+*.bat text eol=crlf
+*.py text eol=lf
+*.tiff binary
+*.pth binary
+*.pt binary
+*.png binary

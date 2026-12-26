@@ -1,0 +1,22 @@
+{
+  "epoch": 28,
+  "val": {
+    "Dice": 0.9471551108416297,
+    "IoU": 0.8996246982074187,
+    "BoundaryF1_2px": 0.981884666492865
+  },
+  "labels": "draft",
+  "random": false,
+  "train": [
+    "data\\train\\Walnut1\\full_AGD_50_000250.tiff",
+    "data\\train\\Walnut1\\full_AGD_50_000210.tiff",
+    "data\\train\\Walnut1\\full_AGD_50_000290.tiff",
+    "data\\train\\Walnut1\\full_AGD_50_000175.tiff",
+    "data\\train\\Walnut1\\full_AGD_50_000325.tiff"
+  ],
+  "test": {
+    "Dice": 0.9589067320546424,
+    "IoU": 0.9211104429114839,
+    "BoundaryF1_2px": 0.9960574696510419
+  }
+}
